@@ -1,0 +1,192 @@
+{
+  "log_file": "data/access_extended.log",
+  "parsed_entries": 692,
+  "skipped_lines": 0,
+  "modes": [
+    {
+      "mode": "baseline",
+      "total_samples": 692,
+      "attack_total": 192,
+      "benign_total": 500,
+      "tp": 22,
+      "fp": 1,
+      "tn": 499,
+      "fn": 170,
+      "tpr_percent": 11.458333333333332,
+      "fpr_percent": 0.2,
+      "precision_percent": 95.65217391304348,
+      "recall_percent": 11.458333333333332,
+      "f1_percent": 20.46511627906977,
+      "analyze_time_ms": 10.539
+    },
+    {
+      "mode": "normalize",
+      "total_samples": 692,
+      "attack_total": 192,
+      "benign_total": 500,
+      "tp": 157,
+      "fp": 3,
+      "tn": 497,
+      "fn": 35,
+      "tpr_percent": 81.77083333333334,
+      "fpr_percent": 0.6,
+      "precision_percent": 98.125,
+      "recall_percent": 81.77083333333334,
+      "f1_percent": 89.20454545454545,
+      "analyze_time_ms": 16.57
+    },
+    {
+      "mode": "full",
+      "total_samples": 692,
+      "attack_total": 192,
+      "benign_total": 500,
+      "tp": 185,
+      "fp": 3,
+      "tn": 497,
+      "fn": 7,
+      "tpr_percent": 96.35416666666666,
+      "fpr_percent": 0.6,
+      "precision_percent": 98.40425531914893,
+      "recall_percent": 96.35416666666666,
+      "f1_percent": 97.36842105263159,
+      "analyze_time_ms": 15.101
+    }
+  ],
+  "categories": [
+    {
+      "category": "attack_default_sqli",
+      "label": "serangan",
+      "total": 50,
+      "baseline_hit": 5,
+      "normalize_hit": 50,
+      "full_hit": 50,
+      "baseline_pct": 10,
+      "normalize_pct": 100,
+      "full_pct": 100
+    },
+    {
+      "category": "attack_manual_obfuscated",
+      "label": "serangan",
+      "total": 50,
+      "baseline_hit": 5,
+      "normalize_hit": 31,
+      "full_hit": 46,
+      "baseline_pct": 10,
+      "normalize_pct": 62,
+      "full_pct": 92
+    },
+    {
+      "category": "attack_tamper_obfuscated",
+      "label": "serangan",
+      "total": 60,
+      "baseline_hit": 12,
+      "normalize_hit": 60,
+      "full_hit": 60,
+      "baseline_pct": 20,
+      "normalize_pct": 100,
+      "full_pct": 100
+    },
+    {
+      "category": "attack_time_based_blind",
+      "label": "serangan",
+      "total": 32,
+      "baseline_hit": 0,
+      "normalize_hit": 16,
+      "full_hit": 29,
+      "baseline_pct": 0,
+      "normalize_pct": 50,
+      "full_pct": 90.625
+    },
+    {
+      "category": "benign_csic_style",
+      "label": "normal",
+      "total": 400,
+      "baseline_hit": 0,
+      "normalize_hit": 0,
+      "full_hit": 0,
+      "baseline_pct": 0,
+      "normalize_pct": 0,
+      "full_pct": 0
+    },
+    {
+      "category": "benign_keyword_overlap",
+      "label": "normal",
+      "total": 100,
+      "baseline_hit": 1,
+      "normalize_hit": 3,
+      "full_hit": 3,
+      "baseline_pct": 1,
+      "normalize_pct": 3,
+      "full_pct": 3
+    }
+  ],
+  "stress_results": [
+    {
+      "category": "stress_attack_distributed_blind",
+      "label": "serangan",
+      "total": 8,
+      "flagged": 0,
+      "rate_pct": 0,
+      "outcome": "Batas FN (blind terdistribusi lintas IP)"
+    },
+    {
+      "category": "stress_benign_multi_slow",
+      "label": "normal",
+      "total": 4,
+      "flagged": 4,
+      "rate_pct": 100,
+      "outcome": "Batas FP (trafik normal lambat berulang)"
+    }
+  ],
+  "sensitivity_sweep": [
+    {
+      "latency_min_count": 1,
+      "main_tp": 185,
+      "main_fp": 4,
+      "main_tpr_percent": 96.35416666666666,
+      "main_fpr_percent": 0.8,
+      "combined_tp": 193,
+      "combined_fp": 8,
+      "combined_tpr_percent": 96.5,
+      "combined_fpr_percent": 1.5873015873015872
+    },
+    {
+      "latency_min_count": 2,
+      "main_tp": 185,
+      "main_fp": 3,
+      "main_tpr_percent": 96.35416666666666,
+      "main_fpr_percent": 0.6,
+      "combined_tp": 193,
+      "combined_fp": 7,
+      "combined_tpr_percent": 96.5,
+      "combined_fpr_percent": 1.3888888888888888
+    },
+    {
+      "latency_min_count": 3,
+      "main_tp": 185,
+      "main_fp": 3,
+      "main_tpr_percent": 96.35416666666666,
+      "main_fpr_percent": 0.6,
+      "combined_tp": 185,
+      "combined_fp": 7,
+      "combined_tpr_percent": 92.5,
+      "combined_fpr_percent": 1.3888888888888888
+    },
+    {
+      "latency_min_count": 5,
+      "main_tp": 185,
+      "main_fp": 3,
+      "main_tpr_percent": 96.35416666666666,
+      "main_fpr_percent": 0.6,
+      "combined_tp": 185,
+      "combined_fp": 3,
+      "combined_tpr_percent": 92.5,
+      "combined_fpr_percent": 0.5952380952380952
+    }
+  ],
+  "throughput_lines": 100000,
+  "throughput_parse_ms": 417.288,
+  "throughput_analyze_ms": 1380.101,
+  "throughput_total_ms": 1797.3890000000001,
+  "throughput_lines_per_sec": 55636.25904019664
+}

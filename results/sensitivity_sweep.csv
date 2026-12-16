@@ -1,0 +1,5 @@
+latency_min_count,main_tp,main_fp,main_tpr_pct,main_fpr_pct,combined_tp,combined_fp,combined_tpr_pct,combined_fpr_pct
+1,185,4,96.35,0.80,193,8,96.50,1.59
+2,185,3,96.35,0.60,193,7,96.50,1.39
+3,185,3,96.35,0.60,185,7,92.50,1.39
+5,185,3,96.35,0.60,185,3,92.50,0.60
